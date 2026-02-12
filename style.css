@@ -1,0 +1,108 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+@font-face {
+    font-family: "Melodrama";
+    src: url("./fonts/Melodrama_Complete-2/Fonts/WEB/fonts/Melodrama-Light.ttf");
+    font-weight: 300;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: "Melodrama";
+    src: url("./fonts/Melodrama_Complete-2/Fonts/WEB/fonts/Melodrama-Regular.ttf");
+    font-weight: 400;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: "Melodrama";
+    src: url("./fonts/Melodrama_Complete-2/Fonts/WEB/fonts/Melodrama-Medium.ttf");
+    font-weight: 500;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: "Melodrama";
+    src: url("./fonts/Melodrama_Complete-2/Fonts/WEB/fonts/Melodrama-Semibold.ttf");
+    font-weight: 600;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: "Melodrama";
+    src: url("./fonts/Melodrama_Complete-2/Fonts/WEB/fonts/Melodrama-Bold.ttf");
+    font-weight: 700;
+    font-style: normal;
+}
+
+:root {
+    --mainColor: black;
+    --logoColor: red;
+    --mainFont: "Montserrat", sans-serif;
+}
+
+* {
+    font-family: var(--mainFont);
+}
+
+/* HEADER */
+
+header {
+    display: flex;
+    justify-content: space-between;
+}
+
+header p {
+    color: var(--logoColor);
+    font-size: 20px;
+    font-weight: 800;
+    margin-left: 80px;
+}
+
+ul {
+    list-style-type: none;
+    display: flex;
+    gap: 20px;
+    margin-right: 80px;
+    margin-top: 20px;
+}
+
+a {
+    text-decoration: none;
+    color: var(--mainColor);
+    font-size: 17px;
+}
+
+/* MAIN */
+
+.container {
+    background-color: #cacaca;
+    padding: 40px;
+    margin-left: 80px;
+    margin-right: 80px;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+}
+
+.card {
+    padding: 15px;
+    border-radius: 4px;
+    display: flex;
+    flex-direction: column;
+    background-color: #ffffff;
+}
+
+.greyBox {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    background-color: grey;
+    margin-bottom: 10px;
+}
+
+.highlight {
+    font-weight: 800;
+}
